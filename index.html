@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harshal Gangadhar Sonawane | Full Stack .NET Developer</title>
+  <meta name="description" content="Portfolio and resume of Harshal Gangadhar Sonawane, Full Stack .NET Developer specializing in C#, ASP.NET Core, .NET 8, MVC, Web API, Entity Framework Core, SQL Server, and React.js.">
+
+  <!-- Google Fonts (MyResume Typography) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Raleway:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Main Template Stylesheet -->
+  <link href="assets/css/main.css" rel="stylesheet">
+</head>
+
+<body class="index-page">
+
+  <!-- Floating Sidebar Navigation -->
+  <header id="header" class="header d-flex flex-column justify-content-center">
+    <button type="button" class="header-toggle d-xl-none" aria-label="Toggle navigation menu" aria-expanded="false">
+      <i class="bi bi-list"></i>
+    </button>
+
+    <nav id="navmenu" class="navmenu" aria-label="Primary Navigation">
+      <ul>
+        <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i><span>Home</span></a></li>
+        <li><a href="#about"><i class="bi bi-person navicon"></i><span>About</span></a></li>
+        <li><a href="#skills"><i class="bi bi-code-slash navicon"></i><span>Skills</span></a></li>
+        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i><span>Resume</span></a></li>
+        <li><a href="#projects"><i class="bi bi-kanban navicon"></i><span>Projects</span></a></li>
+        <li><a href="#contact"><i class="bi bi-envelope navicon"></i><span>Contact</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7">
+            <div class="hero-badge">
+              <span class="dot"></span>
+              <span>Full Stack .NET Developer &bull; Nashik, India</span>
+            </div>
+            <h1>Harshal Gangadhar Sonawane</h1>
+            <p class="hero-role">
+              I'm <span class="typed" data-typed-items="Full Stack .NET Developer, ASP.NET Core &amp; .NET 8 Engineer, RESTful Web API Developer, SQL Server &amp; React.js Developer">Full Stack .NET Developer</span>
+            </p>
+            <p class="hero-lead">
+              Building production-grade enterprise HRMS, Payroll, and database-driven web applications using
+              <strong>C#</strong>, <strong>ASP.NET Core (.NET 8)</strong>, <strong>MVC</strong>, <strong>Web API</strong>,
+              <strong>Entity Framework Core</strong>, <strong>SQL Server</strong>, and <strong>React.js</strong>.
+            </p>
+
+            <div class="hero-actions">
+              <a href="assets/Harshal_Sonawane_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn-primary-accent">
+                <i class="bi bi-file-earmark-person"></i> View Resume
+              </a>
+              <a href="#projects" class="btn-outline-accent">
+                <i class="bi bi-folder2-open"></i> Explore Projects
+              </a>
+              <a href="assets/Harshal_Sonawane_Resume.pdf" download="Harshal_Sonawane_Resume.pdf" class="btn-outline-accent">
+                <i class="bi bi-download"></i> Print / Save PDF
+              </a>
+            </div>
+
+            <div class="social-links" aria-label="Social and Contact Links">
+              <a href="https://www.linkedin.com/in/harshal-sonawane-235115299/" target="_blank" rel="noopener noreferrer" title="LinkedIn Profile" aria-label="LinkedIn">
+                <i class="bi bi-linkedin"></i>
+              </a>
+              <a href="https://github.com/Harsh-sonawane20" target="_blank" rel="noopener noreferrer" title="GitHub Profile" aria-label="GitHub">
+                <i class="bi bi-github"></i>
+              </a>
+              <a href="mailto:hsonawane902@gmail.com" title="Email Harshal" aria-label="Email">
+                <i class="bi bi-envelope-fill"></i>
+              </a>
+              <a href="tel:+917020719293" title="Call +91 7020719293" aria-label="Phone">
+                <i class="bi bi-telephone-fill"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="hero-code-card" aria-label="Developer Stack Summary Card">
+              <div class="hero-code-dots" aria-hidden="true">
+                <span class="d-red"></span>
+                <span class="d-yellow"></span>
+                <span class="d-green"></span>
+              </div>
+              <pre class="mb-0" style="white-space: pre-wrap; font-family: inherit;"><code><span class="code-cmt">// Developer Profile</span>
+<span class="code-kw">public class</span> <span class="code-type">DeveloperProfile</span>
+{
+    <span class="code-kw">public string</span> <span class="code-prop">Name</span> =&gt; <span class="code-str">"Harshal Sonawane"</span>;
+    <span class="code-kw">public string</span> <span class="code-prop">Role</span> =&gt; <span class="code-str">"Jr. Software Engineer (.NET)"</span>;
+    <span class="code-kw">public string[]</span> <span class="code-prop">CoreStack</span> =&gt; [
+        <span class="code-str">"C#"</span>, <span class="code-str">"ASP.NET Core"</span>, <span class="code-str">".NET 8"</span>,
+        <span class="code-str">"MVC"</span>, <span class="code-str">"Web API"</span>, <span class="code-str">"EF Core"</span>,
+        <span class="code-str">"SQL Server"</span>, <span class="code-str">"React.js"</span>
+    ];
+    <span class="code-kw">public string</span> <span class="code-prop">Focus</span> =&gt; <span class="code-str">"RBAC, 3-Tier &amp; Enterprise HRMS"</span>;
+}</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="section-title">
+          <h2>About</h2>
+          <p>
+            Full Stack .NET Developer experienced in translating business requirements into clean, secure, and maintainable enterprise software.
+          </p>
+        </div>
+
+        <div class="row gy-4 align-items-stretch">
+          <div class="col-lg-4">
+            <div class="about-card d-flex flex-column justify-content-between">
+              <div>
+                <div class="avatar-monogram" aria-hidden="true">HS</div>
+                <h3 class="h4 fw-bold mb-1">Harshal Sonawane</h3>
+                <p class="text-primary fw-medium mb-3">Jr. Software Engineer &ndash; Full Stack .NET</p>
+                <p class="text-muted small mb-3">
+                  Developing production-grade HRMS &amp; Payroll modules at JMN Infotech Pvt. Ltd., Nashik.
+                </p>
+                <div class="mb-3">
+                  <span class="stack-pill">.NET 8</span>
+                  <span class="stack-pill">ASP.NET Core</span>
+                  <span class="stack-pill">Web API</span>
+                  <span class="stack-pill">EF Core</span>
+                  <span class="stack-pill">SQL Server</span>
+                  <span class="stack-pill">React.js</span>
+                </div>
+              </div>
+              <div class="d-flex flex-wrap gap-2 pt-3 border-top">
+                <a href="https://www.linkedin.com/in/harshal-sonawane-235115299/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary rounded-pill px-3">
+                  <i class="bi bi-linkedin me-1"></i> LinkedIn
+                </a>
+                <a href="https://github.com/Harsh-sonawane20" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-dark rounded-pill px-3">
+                  <i class="bi bi-github me-1"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-8">
+            <div class="about-card about-content d-flex flex-column justify-content-between">
+              <div>
+                <h3>Full Stack .NET &amp; Enterprise Web Application Developer</h3>
+                <p>
+                  Full Stack .NET Developer with professional experience developing enterprise web applications using
+                  <strong>C#, ASP.NET Core, .NET 8, MVC, Web API, Entity Framework Core, SQL Server, React.js, JavaScript, HTML, and CSS</strong>.
+                </p>
+                <p class="text-muted">
+                  Experienced in developing <strong>HRMS and Payroll</strong> applications covering Employee Master, Attendance, Leave Management,
+                  Salary Structure, Deductions, Payroll Processing, Payslip Generation, Role-Based Access Control (RBAC), reporting, validation,
+                  and business workflows. Strong understanding of MVC and 3-tier architecture, RESTful Web APIs, OOP, authentication, authorization,
+                  debugging, testing, error handling, and Agile development while collaborating with HR users, QA teams, developers, and stakeholders.
+                </p>
+              </div>
+
+              <div class="row mt-3 pt-3 border-top">
+                <div class="col-md-6">
+                  <ul class="about-info-list">
+                    <li><i class="bi bi-chevron-right"></i> <div><strong>Role:</strong> <span>Full Stack .NET Developer</span></div></li>
+                    <li><i class="bi bi-chevron-right"></i> <div><strong>Phone:</strong> <a href="tel:+917020719293">+91 7020719293</a></div></li>
+                    <li class="mb-md-0"><i class="bi bi-chevron-right"></i> <div><strong>City:</strong> <span>Nashik, Maharashtra</span></div></li>
+                  </ul>
+                </div>
+                <div class="col-md-6">
+                  <ul class="about-info-list">
+                    <li><i class="bi bi-chevron-right"></i> <div><strong>Degree:</strong> <span>M.Sc. Computer Science (CGPA: 9.00)</span></div></li>
+                    <li><i class="bi bi-chevron-right"></i> <div><strong>Email:</strong> <a href="mailto:hsonawane902@gmail.com">hsonawane902@gmail.com</a></div></li>
+                    <li class="mb-0"><i class="bi bi-chevron-right"></i> <div><strong>Architecture:</strong> <span>MVC, 3-Tier &amp; RESTful APIs</span></div></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Highlights Strip -->
+        <div class="row gy-4 mt-2">
+          <div class="col-sm-6 col-lg-3">
+            <div class="stats-item">
+              <i class="bi bi-layers"></i>
+              <div class="stat-value">.NET 8</div>
+              <p>ASP.NET Core, MVC &amp; Web API</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="stats-item">
+              <i class="bi bi-building-check"></i>
+              <div class="stat-value">HRMS</div>
+              <p>Production Payroll &amp; HR Modules</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="stats-item">
+              <i class="bi bi-shield-lock"></i>
+              <div class="stat-value">RBAC</div>
+              <p>Auth, Authorization &amp; Validation</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="stats-item">
+              <i class="bi bi-mortarboard"></i>
+              <div class="stat-value">9.00</div>
+              <p>M.Sc. Computer Science CGPA</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section section-alt">
+      <div class="container">
+        <div class="section-title">
+          <h2>Technical Skills</h2>
+          <p>
+            End-to-end engineering capabilities across Microsoft .NET backend services, SQL Server database design, RESTful APIs, and responsive front-end UIs.
+          </p>
+        </div>
+
+        <!-- Core Proficiency Progress Bars (MyResume Signature) -->
+        <div class="row gy-2 mb-5">
+          <div class="col-lg-6">
+            <div class="progress">
+              <span class="skill"><span>C# / ASP.NET Core / .NET 8</span> <i class="val">92%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+            <div class="progress">
+              <span class="skill"><span>ASP.NET Core MVC &amp; 3-Tier Architecture</span> <i class="val">90%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+            <div class="progress">
+              <span class="skill"><span>ASP.NET Core Web API &amp; RESTful APIs (JSON)</span> <i class="val">90%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+            <div class="progress">
+              <span class="skill"><span>Entity Framework Core &amp; OOP</span> <i class="val">88%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="progress">
+              <span class="skill"><span>Microsoft SQL Server / Queries / Stored Procedures</span> <i class="val">88%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+            <div class="progress">
+              <span class="skill"><span>React.js / JavaScript / jQuery</span> <i class="val">82%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+            <div class="progress">
+              <span class="skill"><span>HTML5 / CSS3 / Responsive UI</span> <i class="val">88%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+            <div class="progress">
+              <span class="skill"><span>Authentication, Authorization &amp; RBAC</span> <i class="val">90%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Categorized Skills Matrix (Balanced 2x2 Grid) -->
+        <div class="row gy-4">
+          <div class="col-md-6">
+            <div class="skill-cat-card">
+              <h4><i class="bi bi-filetype-cs"></i> Microsoft .NET &amp; Languages</h4>
+              <span class="skill-tag">C#</span>
+              <span class="skill-tag">ASP.NET Core</span>
+              <span class="skill-tag">.NET 8</span>
+              <span class="skill-tag">.NET Framework</span>
+              <span class="skill-tag">MVC</span>
+              <span class="skill-tag">Entity Framework Core</span>
+              <span class="skill-tag">Object-Oriented Programming (OOP)</span>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="skill-cat-card">
+              <h4><i class="bi bi-hdd-network"></i> Web Technologies &amp; API Development</h4>
+              <span class="skill-tag">ASP.NET Core Web API</span>
+              <span class="skill-tag">RESTful APIs</span>
+              <span class="skill-tag">JSON &amp; API Integration</span>
+              <span class="skill-tag">React.js</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">jQuery</span>
+              <span class="skill-tag">HTML5 &amp; CSS3</span>
+              <span class="skill-tag">Responsive UI</span>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="skill-cat-card">
+              <h4><i class="bi bi-shield-lock"></i> Database &amp; Security Access Control</h4>
+              <span class="skill-tag">Microsoft SQL Server</span>
+              <span class="skill-tag">SQL &amp; SQL Queries</span>
+              <span class="skill-tag">Stored Procedures</span>
+              <span class="skill-tag">Database Design</span>
+              <span class="skill-tag">Authentication &amp; Authorization</span>
+              <span class="skill-tag">Role-Based Access Control (RBAC)</span>
+              <span class="skill-tag">Secure Data Handling &amp; Validation</span>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="skill-cat-card">
+              <h4><i class="bi bi-diagram-3"></i> Architecture, Tools &amp; Practices</h4>
+              <span class="skill-tag">3-Tier Architecture</span>
+              <span class="skill-tag">Separation of Concerns</span>
+              <span class="skill-tag">SDLC &amp; Agile Development</span>
+              <span class="skill-tag">Debugging, Testing &amp; Error Handling</span>
+              <span class="skill-tag">Performance Optimization</span>
+              <span class="skill-tag">Clean Code</span>
+              <span class="skill-tag">Visual Studio Code</span>
+              <span class="skill-tag">Leadership &amp; Teamwork</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Resume</h2>
+          <p>
+            Professional journey, academic background, and core engineering responsibilities across enterprise .NET applications.
+          </p>
+        </div>
+
+        <div class="row gy-4">
+          <!-- Left Column: Summary, Education & Core HRMS Focus -->
+          <div class="col-lg-6">
+            <h3 class="resume-title">Summary</h3>
+            <div class="resume-item">
+              <h4>Harshal Gangadhar Sonawane</h4>
+              <p>
+                <em>
+                  Full Stack .NET Developer with hands-on experience building production HRMS &amp; Payroll systems,
+                  RESTful Web APIs, RBAC security workflows, and SQL Server database solutions using C#, .NET 8, MVC, EF Core, and React.js.
+                </em>
+              </p>
+              <ul>
+                <li>Nashik, Maharashtra, India</li>
+                <li>+91 7020719293 &bull; hsonawane902@gmail.com</li>
+              </ul>
+            </div>
+
+            <h3 class="resume-title">Education</h3>
+            <div class="resume-item">
+              <h4>Master of Computer Science (M.Sc.)</h4>
+              <h5>2024 &ndash; 2025</h5>
+              <p class="resume-org">Savitribai Phule Pune University</p>
+              <p class="mb-0"><strong>CGPA:</strong> 9.00</p>
+            </div>
+
+            <div class="resume-item">
+              <h4>Bachelor of Computer Science (BCS)</h4>
+              <h5>2021 &ndash; 2023</h5>
+              <p class="resume-org">Savitribai Phule Pune University</p>
+              <p class="mb-0"><strong>CGPA:</strong> 7.58</p>
+            </div>
+
+            <div class="resume-item">
+              <h4>Higher Secondary Certificate (HSC)</h4>
+              <h5>2019 &ndash; 2020</h5>
+              <p class="resume-org">Smt. Jijabai Raghunathrao Gunjal Madhyamik &amp; Jr. College, Chandwad</p>
+              <p class="mb-0"><strong>Percentage:</strong> 47.53%</p>
+            </div>
+
+            <h3 class="resume-title">Core Domain &amp; Tools</h3>
+            <div class="resume-item">
+              <h4>Enterprise HRMS &amp; Engineering Stack</h4>
+              <ul>
+                <li><strong>HRMS Modules:</strong> Employee Master, Attendance, Leave Management, Salary Structure, Deductions, Payroll Processing &amp; Payslip Generation.</li>
+                <li><strong>Engineering Practices:</strong> MVC &amp; 3-Tier Architecture, RBAC, SDLC, Agile Collaboration, Requirement Analysis &amp; QA Coordination.</li>
+                <li><strong>Developer Tools:</strong> Visual Studio Code &amp; Microsoft SQL Server.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Right Column: Professional Experience -->
+          <div class="col-lg-6">
+            <h3 class="resume-title">Professional Experience</h3>
+
+            <div class="resume-item">
+              <h4>Jr. Software Engineer &ndash; Full Stack .NET Developer</h4>
+              <h5>May 2025 &ndash; Present</h5>
+              <p class="resume-org">JMN Infotech Pvt. Ltd. &bull; Nashik</p>
+              <ul>
+                <li>Develop and maintain a production-grade HRMS and Payroll application using C#, ASP.NET Core, .NET 8, MVC, Web API, Entity Framework Core, and SQL Server.</li>
+                <li>Build and enhance core HRMS modules including Employee Master, Attendance, Leave Management, Salary Structure, Deductions, Payroll Processing, and Payslip Generation.</li>
+                <li>Implement business rules and validation logic for attendance calculations, leave processing, salary computation, deductions, payroll workflows, and employee records.</li>
+                <li>Design and integrate RESTful Web APIs using ASP.NET Core Web API and JSON with Entity Framework Core and SQL Server queries for reliable data operations.</li>
+                <li>Implement Role-Based Access Control (RBAC), authentication, and authorization while structuring components in MVC and 3-tier architecture.</li>
+                <li>Develop reporting and data-management features, troubleshoot production issues via debugging and error handling, and collaborate with HR stakeholders and QA teams under Agile SDLC.</li>
+              </ul>
+            </div>
+
+            <div class="resume-item">
+              <h4>Software Engineer Intern</h4>
+              <h5>Sep 2024 &ndash; Mar 2025</h5>
+              <p class="resume-org">Softcrowd Technology Pvt. Ltd. &bull; Nashik</p>
+              <ul>
+                <li>Contributed to software development and database-driven application development using .NET technologies and SQL Server.</li>
+                <li>Assisted in implementing application functionality and business logic based on project requirements and defined workflows.</li>
+                <li>Performed debugging, functional validation, and issue analysis to support reliable application behavior.</li>
+                <li>Collaborated with developers to understand requirements, implement features, and maintain reusable application components.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section section-alt">
+      <div class="container">
+        <div class="section-title">
+          <h2>Projects</h2>
+          <p>
+            Key software engineering projects demonstrating .NET backend development, role-based access control, workflow automation, and database architecture.
+          </p>
+        </div>
+
+        <ul class="project-filters" aria-label="Filter projects by technology">
+          <li data-filter="*" class="filter-active">All Projects</li>
+          <li data-filter=".filter-dotnet">ASP.NET Core &amp; Web API</li>
+          <li data-filter=".filter-mvc">MVC &amp; Database</li>
+          <li data-filter=".filter-rbac">RBAC &amp; Security</li>
+        </ul>
+
+        <div class="row gy-4 justify-content-center">
+          <!-- Project 1: Salaga Project -->
+          <div class="col-lg-4 col-md-6 project-item filter-dotnet filter-rbac">
+            <article class="project-card">
+              <div class="project-banner banner-blue">
+                <div>
+                  <span class="badge bg-light text-primary mb-2">Enterprise Workflow</span>
+                  <h3 class="text-white mb-0 h5 fw-bold">Salaga Project</h3>
+                </div>
+                <div class="project-banner-icon" aria-hidden="true">
+                  <i class="bi bi-diagram-3-fill"></i>
+                </div>
+              </div>
+              <div class="project-body">
+                <p>
+                  Service Request and Recruitment Plan modules automating end-to-end creation, assignment, approvals, closure, and reporting.
+                </p>
+                <ul class="project-highlights">
+                  <li>Built with C#, ASP.NET Core, Web API &amp; SQL Server</li>
+                  <li>Role-based access control &amp; approval workflows</li>
+                  <li>Reduced manual tracking with structured status updates</li>
+                </ul>
+                <div class="mb-3">
+                  <span class="skill-tag">C#</span>
+                  <span class="skill-tag">ASP.NET Core</span>
+                  <span class="skill-tag">Web API</span>
+                  <span class="skill-tag">SQL Server</span>
+                </div>
+                <div class="project-footer">
+                  <button type="button" class="btn btn-sm btn-primary rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#projectDetailModal" data-project="salaga">
+                    <i class="bi bi-eye me-1"></i> View Details
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 2: Access Control System -->
+          <div class="col-lg-4 col-md-6 project-item filter-dotnet filter-rbac">
+            <article class="project-card">
+              <div class="project-banner banner-slate">
+                <div>
+                  <span class="badge bg-info text-dark mb-2">Biometric &amp; RFID</span>
+                  <h3 class="text-white mb-0 h5 fw-bold">Access Control System</h3>
+                </div>
+                <div class="project-banner-icon" aria-hidden="true">
+                  <i class="bi bi-shield-check"></i>
+                </div>
+              </div>
+              <div class="project-body">
+                <p>
+                  Centralized access control platform for employee and vehicle entry permissions using face recognition, palm verification, and RFID.
+                </p>
+                <ul class="project-highlights">
+                  <li>Access logs, user-device mapping &amp; entry/exit records</li>
+                  <li>Real-time data synchronization &amp; movement tracking</li>
+                  <li>RBAC, reporting, audit logs &amp; secure validation</li>
+                </ul>
+                <div class="mb-3">
+                  <span class="skill-tag">Backend APIs</span>
+                  <span class="skill-tag">Real-Time Sync</span>
+                  <span class="skill-tag">RBAC</span>
+                  <span class="skill-tag">Audit Logs</span>
+                </div>
+                <div class="project-footer">
+                  <button type="button" class="btn btn-sm btn-primary rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#projectDetailModal" data-project="accessControl">
+                    <i class="bi bi-eye me-1"></i> View Details
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 3: Library Management System -->
+          <div class="col-lg-4 col-md-6 project-item filter-mvc filter-rbac">
+            <article class="project-card">
+              <div class="project-banner banner-teal">
+                <div>
+                  <span class="badge bg-light text-dark mb-2">MVC &amp; SQL</span>
+                  <h3 class="text-white mb-0 h5 fw-bold">Library Management System</h3>
+                </div>
+                <div class="project-banner-icon" aria-hidden="true">
+                  <i class="bi bi-book-half"></i>
+                </div>
+              </div>
+              <div class="project-body">
+                <p>
+                  Database-driven library management application supporting books, members, issue/return workflows, availability tracking, and fine calculation.
+                </p>
+                <ul class="project-highlights">
+                  <li>Fast search &amp; real-time book availability tracking</li>
+                  <li>Separate Admin and User roles with RBAC permissions</li>
+                  <li>Structured MVC architecture &amp; OOP design</li>
+                </ul>
+                <div class="mb-3">
+                  <span class="skill-tag">MVC</span>
+                  <span class="skill-tag">OOP</span>
+                  <span class="skill-tag">SQL</span>
+                  <span class="skill-tag">RBAC</span>
+                </div>
+                <div class="project-footer">
+                  <button type="button" class="btn btn-sm btn-primary rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#projectDetailModal" data-project="library">
+                    <i class="bi bi-eye me-1"></i> View Details
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Contact</h2>
+          <p>
+            Open to Full Stack .NET Developer, ASP.NET Core Backend, and Software Engineering opportunities. Connect directly via email, phone, LinkedIn, or GitHub.
+          </p>
+        </div>
+
+        <div class="row gy-4 justify-content-center">
+          <div class="col-sm-6 col-lg-3">
+            <a href="mailto:hsonawane902@gmail.com" class="contact-card text-decoration-none">
+              <div class="contact-card-icon"><i class="bi bi-envelope"></i></div>
+              <h3>Email</h3>
+              <p>hsonawane902@gmail.com</p>
+            </a>
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <a href="tel:+917020719293" class="contact-card text-decoration-none">
+              <div class="contact-card-icon"><i class="bi bi-telephone"></i></div>
+              <h3>Phone</h3>
+              <p>+91 7020719293</p>
+            </a>
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <a href="https://www.linkedin.com/in/harshal-sonawane-235115299/" target="_blank" rel="noopener noreferrer" class="contact-card text-decoration-none">
+              <div class="contact-card-icon"><i class="bi bi-linkedin"></i></div>
+              <h3>LinkedIn</h3>
+              <p>harshal-sonawane-235115299</p>
+            </a>
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <a href="https://github.com/Harsh-sonawane20" target="_blank" rel="noopener noreferrer" class="contact-card text-decoration-none">
+              <div class="contact-card-icon"><i class="bi bi-github"></i></div>
+              <h3>GitHub</h3>
+              <p>github.com/Harsh-sonawane20</p>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-location-bar">
+          <span><i class="bi bi-geo-alt-fill text-primary me-1"></i> <strong>Location:</strong> Nashik, Maharashtra, India</span>
+          <span class="text-muted d-none d-sm-inline">&bull;</span>
+          <span><i class="bi bi-briefcase-fill text-primary me-1"></i> <strong>Availability:</strong> Full Stack .NET / ASP.NET Core Roles</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer" class="footer">
+    <div class="container">
+      <h3>Harshal Gangadhar Sonawane</h3>
+      <p class="text-muted mb-0">
+        Full Stack .NET Developer &bull; C#, ASP.NET Core, .NET 8, MVC, Web API, EF Core, SQL Server &amp; React.js
+      </p>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/harshal-sonawane-235115299/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="https://github.com/Harsh-sonawane20" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a href="mailto:hsonawane902@gmail.com" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+        <a href="tel:+917020719293" aria-label="Phone"><i class="bi bi-telephone-fill"></i></a>
+      </div>
+      <div class="text-muted small">
+        &copy; <span id="footerYear">2026</span> <strong>Harshal Sonawane</strong>. Built on the MyResume Bootstrap 5 layout.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal fade" id="projectDetailModal" tabindex="-1" aria-labelledby="modalProjectTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header border-bottom">
+          <div>
+            <h4 class="modal-title fw-bold mb-0" id="modalProjectTitle">Project Title</h4>
+            <p class="text-muted small mb-0" id="modalProjectSubtitle">Subtitle</p>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div id="modalProjectTags" class="mb-3"></div>
+          <h6 class="fw-bold mb-2">Key Contributions &amp; Architecture</h6>
+          <ul id="modalProjectBullets" class="mb-0 ps-3"></ul>
+        </div>
+        <div class="modal-footer border-top">
+          <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll Top -->
+  <a href="#hero" id="scroll-top" class="scroll-top" aria-label="Scroll to top">
+    <i class="bi bi-arrow-up-short"></i>
+  </a>
+
+  <!-- Vendor Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
